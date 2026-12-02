@@ -1,0 +1,356 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Logo",
+      "replace_ids": [
+        85313933907097
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/logo.png?raw=true"
+    },
+    {
+      "name": "Sudden death",
+      "replace_ids": [
+        17467242617
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/4-4%20sfx.mp3"
+    },
+    {
+      "name": "Dead sound",
+      "replace_ids": [
+        16810321565
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/0825(1).MP3"
+    },
+    {
+      "name": "Load in sound",
+      "replace_ids": [
+        6384899588
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/intro.mp3"
+    },
+    {
+      "name": "kill sound",
+      "replace_ids": [
+        16530229616,
+        16530229541,
+        16530229695
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/kill%20sound.mp3"
+    },
+    {
+      "name": "keys",
+      "replace_ids": [
+        18175187129
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/orbs.png?raw=true"
+    },
+    {
+      "name": "keys 2",
+      "replace_ids": [
+        17860673529
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/orbs.png?raw=true"
+    },
+    {
+      "name": "textures",
+      "replace_ids": [
+        7658055825
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/textures%202.png?raw=true"
+    },
+    {
+      "name": "Win sound round",
+      "replace_ids": [
+        16810041280
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/win%20sound.mp3"
+    },
+    {
+      "name": "Double jump",
+      "replace_ids": [
+        16770456156,
+        16492958314
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/double%20jump.wav"
+    },
+    {
+      "name": "select",
+      "replace_ids": [
+        177266782
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/select.ogg"
+    },
+    {
+      "name": "Win game sound",
+      "replace_ids": [
+        18239670056
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/win%20game.MP3"
+    },
+    {
+      "name": "N left",
+      "replace_ids": [
+        13854780042
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/left.png?raw=true"
+    },
+    {
+      "name": "G right",
+      "replace_ids": [
+        13854780213
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/right.png?raw=true"
+    },
+    {
+      "name": "Skull dead",
+      "replace_ids": [
+        16802957270
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/dead.png?raw=true"
+    },
+    {
+      "name": "Fonts",
+      "replace_ids": [
+        12187323909,
+        12187323909,
+        12187320363,
+        12187354260,
+        12187342816,
+        12187280273,
+        12187303601,
+        12187262242,
+        12187288714,
+        12187341500,
+        12187271237,
+        12187341020
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/The%20Wild%20Breath%20of%20Zelda.otf"
+    },
+    {
+      "name": "Link",
+      "replace_ids": [
+        121503061771505
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/link.png?raw=true"
+    },
+    {
+      "name": "Zelda",
+      "replace_ids": [
+        133917828562858
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/zelda.png?raw=true"
+    },
+    {
+      "name": "LOBBY TUFF SOOONG",
+      "replace_ids": [
+        17697682466,
+        17733314783,
+        100081814360953,
+        86062306109271,
+        82135261819112,
+        96771526359691,
+        120824068504773,
+        114306049661290,
+        91718252417630,
+        91718252417630,
+        119694504935889
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/Zelda%20Original%20Soundtrack%20-%20Saria's%20Song%20(The%20Lost%20Woods)%20-%20DrSuperMarioMan6464.mp3"
+    },
+    {
+      "type": "group",
+      "name": "sky",
+      "expanded": true,
+      "children": [
+        {
+          "name": "sky bk",
+          "replace_ids": [
+            2108482005,
+            14147881792,
+            135908632589654,
+            84214501374682,
+            10196550937,
+            12261809766
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/bk.tex"
+        },
+        {
+          "name": "dn",
+          "replace_ids": [
+            2108545280,
+            10196550667,
+            14147882149,
+            103020541883227,
+            89972436184102,
+            12261813110
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/dn.tex"
+        },
+        {
+          "name": "ft",
+          "replace_ids": [
+            14147882761,
+            12261809766,
+            135908632589654,
+            84214501374682,
+            10196550367,
+            2108482231
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/ft.tex"
+        },
+        {
+          "name": "lt",
+          "replace_ids": [
+            14147883091,
+            135908632589654,
+            84214501374682,
+            2108482395,
+            12261809766,
+            10196550128
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/lt.tex"
+        },
+        {
+          "name": "rt",
+          "replace_ids": [
+            14147882405,
+            135908632589654,
+            84214501374682,
+            2108482542,
+            12261809766,
+            10196549902
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/rt.tex"
+        },
+        {
+          "name": "up",
+          "replace_ids": [
+            14147881297,
+            72960281658487,
+            92138082970751,
+            2108482676,
+            10196567794,
+            12261813678
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/up2.tex"
+        }
+      ]
+    },
+    {
+      "name": "match point",
+      "replace_ids": [
+        17026600996
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/match%20point.mp3"
+    },
+    {
+      "name": "match making",
+      "replace_ids": [
+        18525513345
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/match%20making.mp3"
+    },
+    {
+      "name": "health",
+      "replace_ids": [
+        17138490999
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/raw/refs/heads/main/0825.MP3"
+    },
+    {
+      "name": "level",
+      "replace_ids": [
+        81461991645938
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/Level%20background.png?raw=true"
+    },
+    {
+      "name": "background weapon",
+      "replace_ids": [
+        13220167337,
+        13220167472,
+        13188242420
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/weapon%20background.png?raw=true"
+    },
+    {
+      "name": "streak",
+      "replace_ids": [
+        17175092502,
+        17094014569
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/streak.png?raw=true"
+    },
+    {
+      "name": "Diamond hands kill effect",
+      "replace_ids": [
+        14632127990
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://github.com/leitopatatua-lab/nubsini/blob/main/background.png?raw=true"
+    }
+  ]
+}
